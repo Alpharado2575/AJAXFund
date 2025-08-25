@@ -1,0 +1,17 @@
+[
+  {
+    "nama": "Alice",
+    "usia": 21,
+    "kota": "Jakarta"
+  },
+  {
+    "nama": "Budi",
+    "usia": 25,
+    "kota": "Bandung"
+  },
+  {
+    "nama": "Citra",
+    "usia": 23,
+    "kota": "Surabaya"
+  }
+]
